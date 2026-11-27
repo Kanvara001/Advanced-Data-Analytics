@@ -1,4 +1,16 @@
+<<<<<<< HEAD
 # ada-lab01-setup
+=======
+\# Advanced Data Analytics
+
+
+
+โปรเจกต์ Lab 01 สำหรับการตั้งค่าสภาพแวดล้อม Python ด้วย venv และการจัดการโค้ดด้วย Git \& GitHub
+
+
+
+\## 1. ข้อมูลโปรเจกต์และผู้จัดทำ
+>>>>>>> 40fcedf (add markdown)
 
 โปรเจกต์ Lab 01 สำหรับการตั้งค่าสภาพแวดล้อม Python ด้วย venv และการจัดการโค้ดด้วย Git & GitHub
 
