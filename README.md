@@ -1,18 +1,6 @@
-<<<<<<< HEAD
-# ada-lab01-setup
-=======
-\# Advanced Data Analytics
+# Advanced Data Analytics
 
-
-
-โปรเจกต์ Lab 01 สำหรับการตั้งค่าสภาพแวดล้อม Python ด้วย venv และการจัดการโค้ดด้วย Git \& GitHub
-
-
-
-\## 1. ข้อมูลโปรเจกต์และผู้จัดทำ
->>>>>>> 40fcedf (add markdown)
-
-โปรเจกต์ Lab 01 สำหรับการตั้งค่าสภาพแวดล้อม Python ด้วย venv และการจัดการโค้ดด้วย Git & GitHub
+การตั้งค่าสภาพแวดล้อม Python ด้วย venv และการจัดการโค้ดด้วย Git & GitHub
 
 ## 1. ข้อมูลโปรเจกต์และผู้จัดทำ
 
@@ -27,7 +15,7 @@
 ### โครงสร้างโปรเจกต์
 
 ```
-ada-lab01-setup/
+Advanced-Data-Analytics/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -54,18 +42,18 @@ ada-lab01-setup/
 2. รันคำสั่ง clone
 
    ```bash
-   git clone https://github.com/Kanvara001/ada-lab01-setup.git
+   git clone https://github.com/Kanvara001/Advanced-Data-Analytics.git
    ```
 
 3. เข้าไปในโฟลเดอร์โปรเจกต์
 
    ```bash
-   cd ada-lab01-setup
+   cd Advanced-Data-Analytics
    ```
 
 ### ขั้นที่ 3: สร้าง Virtual Environment
 
-รันคำสั่งภายในโฟลเดอร์ `ada-lab01-setup`
+รันคำสั่งภายในโฟลเดอร์ `Advanced-Data-Analytics`
 
 ```bash
 python -m venv .venv      # Windows
