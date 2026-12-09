@@ -10,3 +10,4 @@ __pycache__/
 # OS Specific files
 .DS_Store
 Thumbs.db
+reports/

@@ -1,0 +1,21 @@
+date,product,category,amount,quantity
+2024-01-02,Laptop Pro 15,Electronics,45000,1
+2024-01-02,USB-C Hub,Electronics,890,3
+2024-01-03,Office Chair,Furniture,8500,2
+2024-01-03,Python Book,Books,650,5
+2024-01-04,Wireless Mouse,Electronics,1200,4
+2024-01-04,Standing Desk,Furniture,15000,1
+2024-01-05,Keyboard Mech,Electronics,3200,2
+2024-01-05,Data Science Book,Books,750,3
+2024-01-06,Monitor 27",Electronics,12000,1
+2024-01-06,Desk Lamp,Furniture,490,6
+2024-01-07,Webcam HD,Electronics,2800,2
+2024-01-07,ML with Python,Books,850,4
+2024-01-08,SSD 1TB,Electronics,3500,3
+2024-01-08,Ergonomic Chair,Furniture,22000,1
+2024-01-09,Raspberry Pi,Electronics,1800,5
+2024-01-09,Statistics Book,Books,580,2
+2024-01-10,Headphones Pro,Electronics,5500,2
+2024-01-10,Bookshelf,Furniture,3200,1
+2024-01-11,Arduino Kit,Electronics,950,4
+2024-01-11,Linear Algebra,Books,420,3
